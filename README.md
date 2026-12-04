@@ -1,7 +1,4 @@
-<div align="center">
-  <img src="Laas.png" width="100%" style="border-radius: 12px;" />
-</div>
-<br/>
+
 
 <div >
   <h1>Hey, I'm <b>Laasya</b></h1>
